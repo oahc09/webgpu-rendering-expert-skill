@@ -1,0 +1,5 @@
+task_id,rule_id,source_anchor,fixture_id,test_id,scope
+F02,ROUTE-01,references/00_expert_entry/routing.yaml,public-route-corpus,tests/public.py,public bilingual offline fixed corpus
+F03,RECEIPT-01,schemas/receipt.schema.json,generated-offline-receipts,tests/public.py,integrity and external expectations only
+W01,TRI-01,https://www.w3.org/TR/2026/CRD-webgpu-20261116/#dom-gpuqueue-submit,examples/triangle,tests/browser.py,visible output only; physical GPU not established
+W01,IDL-01,https://www.w3.org/TR/2026/CRD-webgpu-20261116/#idl-index,registry/webgpu_api.json,tools/registry/snapshot.mjs,top-level declarations only

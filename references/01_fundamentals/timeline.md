@@ -6,3 +6,5 @@
 4. Queue：submit 把命令排队。onSubmittedWorkDone 表示此前提交完成，仍不是 GPU 时间戳或已呈现的证明。
 5. Presentation：用浏览器可见输出另作验证。?draw=0 是故意只清屏的对照：如果清屏正常，问题在 draw 或下游，不是没有提交。删掉查询参数再比较。
 Device lost 时此例停止。完整恢复须重建设备及其资源，不复用旧管线或纹理。
+
+[冻结规范的顶层声明索引](../../registry/webgpu_api.json) 与 [生成方法](../../tools/registry/README.md)。删除一个顶层声明应在 audit 的 changed 输出中列出其名称。

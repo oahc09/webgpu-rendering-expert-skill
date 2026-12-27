@@ -1,1 +1,3 @@
 No distribution license has been selected for the original work in this initial development slice. Upstream materials linked in registry/source_manifest.json remain subject to their respective terms; no third-party assets or code are bundled. This notice does not apply a third-party project's license to this project.
+
+Index generation uses the separately installed webidl2@24.5.0 parser (W3C license; lockfile records integrity). registry/webgpu_api.json is factual declaration metadata generated from the dated WebGPU specification, © W3C; see https://www.w3.org/copyright/document-license-2023/. Specification text and parser implementation are not redistributed here.
