@@ -1,0 +1,17 @@
+{
+  "reviewed":"2026-12-27",
+  "normative_baseline":[
+    {"id":"webgpu","url":"https://www.w3.org/TR/2026/CRD-webgpu-20261116/","status":"Candidate Recommendation Draft"},
+    {"id":"wgsl","url":"https://www.w3.org/TR/2026/CRD-WGSL-20261128/","status":"Candidate Recommendation Draft"}
+  ],
+  "experimental_editor_sources":[
+    {"url":"https://github.com/gpuweb/gpuweb/blob/865201d64fb0c5d3f3e1f4a41c32120882a47187/spec/index.bs","blob":"ac9925206b1ae17c805a75550d0ad1d2e0e6f6d2"},
+    {"url":"https://github.com/gpuweb/gpuweb/blob/865201d64fb0c5d3f3e1f4a41c32120882a47187/wgsl/index.bs","blob":"bedc7235828eed378706276ab0c5520602c123ea"}
+  ],
+  "cts":{"url":"https://github.com/gpuweb/cts/tree/d4bb3570b7ec5a0b76926627fd6ac1a07c437b718","result":"NOT_RUN"},
+  "design_references":[
+    "https://github.com/oahc09/vulkan-rendering-expert-skill/blob/bcc1387f2f5884ffee5a4c3737dbdd1cb2236e0d/SKILL.md",
+    "https://github.com/oahc09/gles-rendering-expert-skill/blob/6d5cd9870a6d49df11c10b25b8e7bf6dc2b3ac19/SKILL.md"
+  ],
+  "scope":"Links, not vendored specifications or third-party code. Borrowed workflow idea: hard constraints before route-specific references; no cross-API transplant of validation rules."
+}

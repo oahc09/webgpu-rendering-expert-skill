@@ -1,0 +1,2 @@
+# WebGPU rendering expert
+Start at [SKILL.md](SKILL.md). This development slice ships an offline intent router, evidence checker and minimal triangle. It is not a complete v1.0 release. Python 3.11+ needs no third-party packages. Run `python tools/webgpu.py --help` from this repository; the script itself also accepts absolute paths from other working directories. Serve the example over localhost; open [the timeline guide](references/01_fundamentals/timeline.md). No silent renderer substitution or claim of physical GPU acceptance.
