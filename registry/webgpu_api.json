@@ -1,0 +1,1057 @@
+{
+ "scope": "top-level WebIDL declarations (not resolved/inherited members)",
+ "source": "https://www.w3.org/TR/2026/CRD-webgpu-20261116/#idl-index",
+ "idlSha256": "de2fd1eb88e5e88f192a90ce7c196bf9ec549ae871aa81e2fa634884487e55c0",
+ "parser": "webidl2@24.5.0",
+ "columns": [
+  "declarationDigest",
+  "inherits",
+  "ownMemberOrValueCount"
+ ],
+ "typeCounts": {
+  "interface mixin": 7,
+  "dictionary": 61,
+  "enum": 33,
+  "interface": 39,
+  "includes": 37,
+  "typedef": 25,
+  "namespace": 5
+ },
+ "declarations": {
+  "interface mixin GPUObjectBase": [
+   "d4e938d6064cd482e5b788e2a0eff82fbaf6dc1ca7e48cc0c2eba9c9f08172a6",
+   null,
+   1
+  ],
+  "dictionary GPUObjectDescriptorBase": [
+   "441b86830cb759dda15cec47872f689dbc9b00aa163bec889ef28658f51bca3d",
+   null,
+   1
+  ],
+  "enum GPUFeatureName": [
+   "187ab9393f8802902ce086de57ecc309430149d6aaecdcf5ac5b5c192caa287e",
+   null,
+   25
+  ],
+  "interface GPUSupportedLimits": [
+   "a7f4dadf19ba40a40fee07b3b53b88f8292811a9e9382dfec209f4319f2fa1de",
+   null,
+   36
+  ],
+  "interface GPUSupportedFeatures": [
+   "3fca8c470b36289a4b626976a8f46a51f068d749577d305d32729c37d8547e05",
+   null,
+   1
+  ],
+  "interface WGSLLanguageFeatures": [
+   "718fa03b90ad979f57c65ff622c0f3e87421977d9e0f4bec718b2130681450fd",
+   null,
+   1
+  ],
+  "interface GPUAdapterInfo": [
+   "69c146e049ca1f1abe1920fdf4ee5c1c882a1299c548c7b04873e5fff12c464c",
+   null,
+   7
+  ],
+  "interface mixin NavigatorGPU": [
+   "b7e58d52c04db3d4d06484e3f857882f315bd3502a5ac7381fa961989b3cc895",
+   null,
+   1
+  ],
+  "Navigator includes NavigatorGPU": [
+   "35eef56d1aa39013ba3f3728a022796775c5b5ebd94723d5cc6fcd527a458da1",
+   null,
+   0
+  ],
+  "WorkerNavigator includes NavigatorGPU": [
+   "5264e2a282a1a79eb4e8815a08d9ccd4ab94f1f15ea7a14ab596c054ad7ced13",
+   null,
+   0
+  ],
+  "interface GPU": [
+   "5d3b9e11a92ae33688b3d6be9ca7715eab4fa4fc13675c96ac68104033f002a8",
+   null,
+   3
+  ],
+  "dictionary GPURequestAdapterOptions": [
+   "07993ae9f94ed60397959bc5fe6201f0267904d3600a115d047130c3797eebb4",
+   null,
+   4
+  ],
+  "enum GPUPowerPreference": [
+   "09634775dde4f35964b60c9ac845df0166cf30bf4751b817867c4dd8a80910a4",
+   null,
+   2
+  ],
+  "interface GPUAdapter": [
+   "df2ff2adda15499c97514b3429ae09ed07e58aeadcdaa9d190294b1194cd1bcb",
+   null,
+   4
+  ],
+  "dictionary GPUDeviceDescriptor": [
+   "3067cd8ee7f3b6505772101af6ee352ca06c4a8d149fc3fc4f93f8a179e3d919",
+   "GPUObjectDescriptorBase",
+   3
+  ],
+  "interface GPUDevice": [
+   "146af4e6ee8e541da05272d912fb2096c6544ea3434da9e9d78f27145e75563b",
+   "EventTarget",
+   20
+  ],
+  "GPUDevice includes GPUObjectBase": [
+   "db9747627d038093b1aeecb746373874e54eb1e9e81442a908d3ef00e1ed4790",
+   null,
+   0
+  ],
+  "interface GPUBuffer": [
+   "21d9aec59450d8f0aa2bed515af862a902761b5beb75d371d8094336fa4ebea2",
+   null,
+   7
+  ],
+  "GPUBuffer includes GPUObjectBase": [
+   "d0222a5c3a73ef222366e51208adc66782d0afb03e1bcbb8e6d4f6983f9054a1",
+   null,
+   0
+  ],
+  "enum GPUBufferMapState": [
+   "22de06714f5cfc06d8837ecbf9295df6e126318f150c8b56809a5323c8ed09c6",
+   null,
+   3
+  ],
+  "dictionary GPUBufferDescriptor": [
+   "ea0ec072cbee044017838c7109985f0a65e87d7bbbe06a284f6ac0207d87670d",
+   "GPUObjectDescriptorBase",
+   3
+  ],
+  "typedef GPUBufferUsageFlags": [
+   "070edba586739e474fb325f7a47ec18e851c52c46508775598a33015f19d0c0e",
+   null,
+   0
+  ],
+  "namespace GPUBufferUsage": [
+   "7fa21c4888305c41c3924a7213f4a5a685736745817b7edfe05d8ce4f5eadaf3",
+   null,
+   10
+  ],
+  "typedef GPUMapModeFlags": [
+   "00cec4d2da4400a9a767370003be2f32d78a88a3bd022cca49f9954198a8092d",
+   null,
+   0
+  ],
+  "namespace GPUMapMode": [
+   "18be8bf459eded6e2cfe2ed332fd9e2946cca236bb7727c131467786b76af77c",
+   null,
+   2
+  ],
+  "interface GPUTexture": [
+   "09bafbb7611599159f534915a508153085e197b3cd7c70778e88a56173774164",
+   null,
+   11
+  ],
+  "GPUTexture includes GPUObjectBase": [
+   "14f05585df2f486d83e829bb2e3843b45b8bec7971ac26186ad3e41030c02df6",
+   null,
+   0
+  ],
+  "dictionary GPUTextureDescriptor": [
+   "d0825187dfadb8e30f73ae0936aedd293f9a8549cc2885ec6d4b9d075aceebbb",
+   "GPUObjectDescriptorBase",
+   8
+  ],
+  "enum GPUTextureDimension": [
+   "45fbebebb8df8cf94e14446efb770789e116675407229c7691f276fd0ca11bb8",
+   null,
+   3
+  ],
+  "typedef GPUTextureUsageFlags": [
+   "4aef914cd963c6378b1c4a3da22b6fe1bb49a6a1d1ff4bf5b8c4004a6ef9be22",
+   null,
+   0
+  ],
+  "namespace GPUTextureUsage": [
+   "406e46813d9428b8fb32ebfc8b6b5865492a79f092baaa63d019ded4bb768435",
+   null,
+   6
+  ],
+  "interface GPUTextureView": [
+   "ffe107bd7230a8fbc8ebb5bbd50830e23af8c1f0e9b7798c0593d4897019db4e",
+   null,
+   0
+  ],
+  "GPUTextureView includes GPUObjectBase": [
+   "278f9a48842bd228aff2788a48ef21feefac0f218f08c653d8fbfbab59a53059",
+   null,
+   0
+  ],
+  "dictionary GPUTextureViewDescriptor": [
+   "0e2db37797bed41043efaa07112fcbe3b26f9450c84791f196d1fb0b136dd313",
+   "GPUObjectDescriptorBase",
+   9
+  ],
+  "enum GPUTextureViewDimension": [
+   "b7dfdf0fd09f1c2353a667ae28ea9725fcba2bb3d05e4fcf64de4ff683874a60",
+   null,
+   6
+  ],
+  "enum GPUTextureAspect": [
+   "6877017230f8009c467482b77f58203c4c551feadfe48693c57de693fc7097c4",
+   null,
+   3
+  ],
+  "enum GPUTextureFormat": [
+   "b2bc38b2ee47e086ee037688c4519ff61fde377301ffac2484d07c2b51b93422",
+   null,
+   101
+  ],
+  "interface GPUExternalTexture": [
+   "11773e817608a9540644247ced39f8b702a0f7b0258fbd066f200f8065765ad3",
+   null,
+   0
+  ],
+  "GPUExternalTexture includes GPUObjectBase": [
+   "03118e7fed6d73ded2691e4e0ed21055bc9b8b7c000799dffc177d0fba5a847c",
+   null,
+   0
+  ],
+  "dictionary GPUExternalTextureDescriptor": [
+   "421d10d4afe6bf15bcc648020f829ab0365befb17a5f8d802eba213cffbd1d66",
+   "GPUObjectDescriptorBase",
+   2
+  ],
+  "interface GPUSampler": [
+   "8f57733e6ba9de4973f05be1ae3af7a1ba8dea2e90742260034736a33ed7fba9",
+   null,
+   0
+  ],
+  "GPUSampler includes GPUObjectBase": [
+   "43fa9de3bc35b17ca5b46e3bd5684cb709dade3c84bddb611558d495c50ed37d",
+   null,
+   0
+  ],
+  "dictionary GPUSamplerDescriptor": [
+   "a7b22955b703bd7e16a1b88fe5ccbf5d90fbf22577df4d3385c993ca32116559",
+   "GPUObjectDescriptorBase",
+   10
+  ],
+  "enum GPUAddressMode": [
+   "9a2b777f1e0bca32625eae66939e511f42fdfcf3f802f85f6b709cd48a6eb141",
+   null,
+   3
+  ],
+  "enum GPUFilterMode": [
+   "874aed2ad0d3ae9d74dc093b3a1516ccc6a5555f9ed38cb9e3c7c45e05921977",
+   null,
+   2
+  ],
+  "enum GPUMipmapFilterMode": [
+   "55b00d71a8561be695092666cc37de67164e2c64a6f4d6993296e34d4ac6c575",
+   null,
+   2
+  ],
+  "enum GPUCompareFunction": [
+   "71cb9f8b0a58e4a77aeeda74b2f8180bf57a8e5f7ccc10c897959ef9792b1e12",
+   null,
+   8
+  ],
+  "interface GPUBindGroupLayout": [
+   "48f3aedb672653d13743a0dd462720e65041b6ee3e1d8149a676e01b4c6b286a",
+   null,
+   0
+  ],
+  "GPUBindGroupLayout includes GPUObjectBase": [
+   "7141514b91b656018c279375cfc3a168eafeed095f2cf725069ed646aa714920",
+   null,
+   0
+  ],
+  "dictionary GPUBindGroupLayoutDescriptor": [
+   "da5ac37f990c67f6f63cf968b6adcd12f6635bd7c54a78b575489cf00ad47a1c",
+   "GPUObjectDescriptorBase",
+   1
+  ],
+  "dictionary GPUBindGroupLayoutEntry": [
+   "ed618cd14a309fc778b625db7aa4c16bd1a490c5272642deed1d804f76258b48",
+   null,
+   7
+  ],
+  "typedef GPUShaderStageFlags": [
+   "a925cae90fa90c1c3674af28042d9b6939ac42dbccd1fc8ffc58de8cc6f5f671",
+   null,
+   0
+  ],
+  "namespace GPUShaderStage": [
+   "f3a66d415329df45010e66082344d75de6ba2646815a0543a8e2f86ff5005865",
+   null,
+   3
+  ],
+  "enum GPUBufferBindingType": [
+   "1b4c9c2c6acebdacc19b09fdc530883acaec6745d58275725add00f64f68ac8e",
+   null,
+   3
+  ],
+  "dictionary GPUBufferBindingLayout": [
+   "2ab78015cba3d34ce69ff883c7c15dcf5ab83d581ffef6836c8787b6ff625eda",
+   null,
+   3
+  ],
+  "enum GPUSamplerBindingType": [
+   "21af2e1502665cc81504c3e487885da95a124d511f988bd398d3ca9584694bcb",
+   null,
+   3
+  ],
+  "dictionary GPUSamplerBindingLayout": [
+   "e31b62886e55fb22c13dd0238f524dda28f9ffb7080079faad0c14fc32b63433",
+   null,
+   1
+  ],
+  "enum GPUTextureSampleType": [
+   "90dc521ff20c528fdb164b4e9536a2da57bd8756cdb029b540e48fbdf44e200e",
+   null,
+   5
+  ],
+  "dictionary GPUTextureBindingLayout": [
+   "33964ecd4709a342540d1950631bb0e442e9484eec81afebbdb65b06d01c189a",
+   null,
+   3
+  ],
+  "enum GPUStorageTextureAccess": [
+   "d2b5c7f4407ba4bacccbc49d775686c8c8a28e381428c1c8cbd20d87bc8fa326",
+   null,
+   3
+  ],
+  "dictionary GPUStorageTextureBindingLayout": [
+   "a8d4d03fe4022aaa374e76b89529f57c2d91fba90ff0fbd54c0ac3cd4efc779d",
+   null,
+   3
+  ],
+  "dictionary GPUExternalTextureBindingLayout": [
+   "f3e3c9ecce1a9787746c351deff2a3bdd4e5a086bfaaa8f19c44673df8adf778",
+   null,
+   0
+  ],
+  "interface GPUBindGroup": [
+   "be585a8a0f6878a5c429fffb2f9757f2c7b34ec60f53c186e2e1754ff49813e2",
+   null,
+   0
+  ],
+  "GPUBindGroup includes GPUObjectBase": [
+   "0c9491649e18f34735402204039180b8f1118f202664dc0fda4b9ef77136612f",
+   null,
+   0
+  ],
+  "dictionary GPUBindGroupDescriptor": [
+   "676e87b3eb9893042c4f32a51548f1bf79f4e06cae2a3deabeecb52c39aa5e7e",
+   "GPUObjectDescriptorBase",
+   2
+  ],
+  "typedef GPUBindingResource": [
+   "b0328412acf0059a6aa0c3b1b4fd0988827165311bf6ac2a0de81420dde6b046",
+   null,
+   0
+  ],
+  "dictionary GPUBindGroupEntry": [
+   "7c8cd746af97c0231b1ecae91110512f9abc8cc3c0663fc238509a0160b427a8",
+   null,
+   2
+  ],
+  "dictionary GPUBufferBinding": [
+   "500aa3d9b921852dca41379d0ddd422ede12ba4a29e5aa8c8584121ebc2d51c1",
+   null,
+   3
+  ],
+  "interface GPUPipelineLayout": [
+   "f9e837a88f2d8cd6971c247056f6c3e2da1b005eebef917b7538f7781a243fb9",
+   null,
+   0
+  ],
+  "GPUPipelineLayout includes GPUObjectBase": [
+   "5343062dc541d72d2284dc3121bb05dd7c8517beb65cf060600d1d0c446ec810",
+   null,
+   0
+  ],
+  "dictionary GPUPipelineLayoutDescriptor": [
+   "ae4d137af842cb5435db9a9379170c4401f71c902da01e8c4fcb474e750e850c",
+   "GPUObjectDescriptorBase",
+   2
+  ],
+  "interface GPUShaderModule": [
+   "6e91826814d1828bebd40a260bc3da4d2dae9789a0d8648a235fb7c4a6f22f60",
+   null,
+   1
+  ],
+  "GPUShaderModule includes GPUObjectBase": [
+   "aaadb4f133c74b8f06702eb3de8f96c5d8c680b8e4a925b8143c066532966682",
+   null,
+   0
+  ],
+  "dictionary GPUShaderModuleDescriptor": [
+   "147f6d22b5aadf1b3b0d6ca2b31909bc2799ad080f318b42fc1263bdf93e7561",
+   "GPUObjectDescriptorBase",
+   2
+  ],
+  "dictionary GPUShaderModuleCompilationHint": [
+   "32fbd85a2276ef4f9ff8f7f1d4c735d30268a37d9852451db353b1ca728606b9",
+   null,
+   2
+  ],
+  "enum GPUCompilationMessageType": [
+   "677cbfd089445b5cd084e1a26ee0e7e8d831336171976eb701fd5a49fc01088c",
+   null,
+   3
+  ],
+  "interface GPUCompilationMessage": [
+   "e9e999454fb8def1436c958750475c6d05df3c3787e6996a7341872867c680e8",
+   null,
+   6
+  ],
+  "interface GPUCompilationInfo": [
+   "9a19e864d5d689d2b2edb760cd4f0d4ab13a93e6a04fb123f7e5d55ed349064a",
+   null,
+   1
+  ],
+  "interface GPUPipelineError": [
+   "9427589a6b8d7e67f845069c79d7789633e4036f383a578df40b101e7a0d7f64",
+   "DOMException",
+   2
+  ],
+  "dictionary GPUPipelineErrorInit": [
+   "5d58d28d20c0165118f1c690abaf356f463e6cef2fa7d7ff62fb3744fe704d18",
+   null,
+   1
+  ],
+  "enum GPUPipelineErrorReason": [
+   "41d2e98fe5ce59d6163a886ea76136ec3dd2672b1db85cc002c0facb282dd55d",
+   null,
+   2
+  ],
+  "enum GPUAutoLayoutMode": [
+   "12c05fc80224172331a40b0209730f63c7c4f430717c02dea0026f587fcafe43",
+   null,
+   1
+  ],
+  "dictionary GPUPipelineDescriptorBase": [
+   "95c0096b9719b23d03c77e0847aecc7276ab0ae81caa19fc65736daac16f748c",
+   "GPUObjectDescriptorBase",
+   1
+  ],
+  "interface mixin GPUPipelineBase": [
+   "17fa63991668f94a68acd3e20b2869273da03dabd35e047a1501ddf908dd168c",
+   null,
+   1
+  ],
+  "dictionary GPUProgrammableStage": [
+   "eb910765e9da3fcc9570d30dd3edd26a0a50096eec3986d4a01039a8d4f47da9",
+   null,
+   3
+  ],
+  "typedef GPUPipelineConstantValue": [
+   "9dc1eb6238decac131fb2f3813f33728637bb538563a6aca90c27a339b4abc4e",
+   null,
+   0
+  ],
+  "interface GPUComputePipeline": [
+   "7fe5f424f85aafb5c4995ad203b9e0492c181305be2721728ad6d240a1511123",
+   null,
+   0
+  ],
+  "GPUComputePipeline includes GPUObjectBase": [
+   "60d6a7c0b26bdf9f2f1651a41f90de2cd865aa52b52db2ff0ef7dd76e0ee0688",
+   null,
+   0
+  ],
+  "GPUComputePipeline includes GPUPipelineBase": [
+   "7d304f023d19c0dc0957a1bf78b62cd9525e3d082e56dd091588044e9a8d415e",
+   null,
+   0
+  ],
+  "dictionary GPUComputePipelineDescriptor": [
+   "6e389f81bd309df699f6ce4ca73497f9e2482efed903befd9f9093b3720e8248",
+   "GPUPipelineDescriptorBase",
+   1
+  ],
+  "interface GPURenderPipeline": [
+   "53ac366de5321c3a2e97e535ca784c48bc8942ba37fe9892fd077ca7ab74b42e",
+   null,
+   0
+  ],
+  "GPURenderPipeline includes GPUObjectBase": [
+   "963d34092d1cebcb3f23b141cd7cbae7538b070e9e84ae776df2552c98513085",
+   null,
+   0
+  ],
+  "GPURenderPipeline includes GPUPipelineBase": [
+   "40f0d7e3a56c3683503b7c957476c4d450316f8a36306e4587c596c2defa53b7",
+   null,
+   0
+  ],
+  "dictionary GPURenderPipelineDescriptor": [
+   "6adf5bbdaa3f795994149a4a888c4afbce75bb7839fb91f6de18708f7fb14abe",
+   "GPUPipelineDescriptorBase",
+   5
+  ],
+  "dictionary GPUPrimitiveState": [
+   "51af7fbfbb4d743d6b9d57715bd282007e65b2e3d13db0832eab088b0bba8c1c",
+   null,
+   5
+  ],
+  "enum GPUPrimitiveTopology": [
+   "5fda090f42b3bb41cc4ff932d29dd45a495317f112c3ad3c03ee1d4560c477b0",
+   null,
+   5
+  ],
+  "enum GPUFrontFace": [
+   "7fffd028d914a95b3c8e5a8ddeffb1271f92aa097ce44630c66f78a221989af0",
+   null,
+   2
+  ],
+  "enum GPUCullMode": [
+   "f97a50a5f4e1e00dfbe300afe63e02005a563f759018602c08b305a6cd7a0e91",
+   null,
+   3
+  ],
+  "dictionary GPUMultisampleState": [
+   "d1c9ee454a2c0b7e9a9cad3a9751b7e94f8a47d363b2b95f43f7e683bf96e11b",
+   null,
+   3
+  ],
+  "dictionary GPUFragmentState": [
+   "e27c27c577d0e5fe40183706b8c31777f03b7239201e9aea0c4d314c42f9233c",
+   "GPUProgrammableStage",
+   1
+  ],
+  "dictionary GPUColorTargetState": [
+   "714bdd61a2e56150a7d9bdb9e5874d23c785e5b67da011265a23b81cb4c85da8",
+   null,
+   3
+  ],
+  "dictionary GPUBlendState": [
+   "8a262b9ed5d4468a81359acae05eddac86bbcad26ea0ed74a433b8cf9286cb81",
+   null,
+   2
+  ],
+  "typedef GPUColorWriteFlags": [
+   "a7629902c019cea227998ee3c59c046ad9c92550f9c80c7838b3b7767d47a2da",
+   null,
+   0
+  ],
+  "namespace GPUColorWrite": [
+   "12120961a69ed037d08cce2787e3056f74362c9bb7410059782781eb5d5bcf7a",
+   null,
+   5
+  ],
+  "dictionary GPUBlendComponent": [
+   "d4026dc38b4d885bd970ac0dd9f136d53e7c258c39083810c1f0a0e334ebbcf3",
+   null,
+   3
+  ],
+  "enum GPUBlendFactor": [
+   "814b61013958a52ca8bfd1d0be0786df3d2466b4187508344b5af211204cdcc5",
+   null,
+   17
+  ],
+  "enum GPUBlendOperation": [
+   "9ddfbea5b440f564a510ff172408faa18d582f4697f56f749a2b60a96088dd9b",
+   null,
+   5
+  ],
+  "dictionary GPUDepthStencilState": [
+   "5b8daa99d327fdd45550315c593bfde99fe56947d43a0912d0331be51ca22f1d",
+   null,
+   10
+  ],
+  "dictionary GPUStencilFaceState": [
+   "2856cd52b5aa19f17cb213ede470dbc34baea45517156b3ab6bf42e1b42b40fd",
+   null,
+   4
+  ],
+  "enum GPUStencilOperation": [
+   "df91bdd16ac60e45d6bf2e45a2b38112b12fefbd22122764e19f6dc2fd6a5b81",
+   null,
+   8
+  ],
+  "enum GPUIndexFormat": [
+   "7db6a72a379147112f4a8139c53ea94f6f290b4235523b1053623077ea230e6c",
+   null,
+   2
+  ],
+  "enum GPUVertexFormat": [
+   "226f57c624a69fdb81d0e67805b511d79cc9ec4cacb0dfa29d33c43e99cb3e11",
+   null,
+   42
+  ],
+  "enum GPUVertexStepMode": [
+   "f6f0ebbdc88a9df4390b1a97a492f7c5d0358412dcb885e53d92e2bb71e2a540",
+   null,
+   2
+  ],
+  "dictionary GPUVertexState": [
+   "8b00cd4abe5efb3df24ac601506b97a9f313bdeb142cdbdc4aacb630fdd0a515",
+   "GPUProgrammableStage",
+   1
+  ],
+  "dictionary GPUVertexBufferLayout": [
+   "c8d1d081cdd54292626ae85131b6a378106ba5ad0c93a411740c5f8c2b69a303",
+   null,
+   3
+  ],
+  "dictionary GPUVertexAttribute": [
+   "dd135fbd594ecfe2bc835cfa23c62f05160d78b21aaa15e8d608a4a5680ae608",
+   null,
+   3
+  ],
+  "dictionary GPUTexelCopyBufferLayout": [
+   "000652d22a2b5380f71b9916ffd6e01d32031b9fdac9233b153f68efba17ef12",
+   null,
+   3
+  ],
+  "dictionary GPUTexelCopyBufferInfo": [
+   "478f631032ee1f23b9525b007ec08c683952c1c7485e680b043195725971435a",
+   "GPUTexelCopyBufferLayout",
+   1
+  ],
+  "dictionary GPUTexelCopyTextureInfo": [
+   "f3f5cc049377022b3a2f346f3f50b67e07509da5bd35cdf855cdb4549cb67eb1",
+   null,
+   4
+  ],
+  "dictionary GPUCopyExternalImageDestInfo": [
+   "4659d864e73cf5f44fba0bdc562eac3240e5a44ea44eaef562dc40b9b30865c1",
+   "GPUTexelCopyTextureInfo",
+   2
+  ],
+  "typedef GPUCopyExternalImageSource": [
+   "8ee3836c6df0b8ddb4eb4b2e4d6eb80261d5ab581854746db68d4ec5e9f24841",
+   null,
+   0
+  ],
+  "dictionary GPUCopyExternalImageSourceInfo": [
+   "c530b26e0869ddd61b8c0420048c4fd310a25e5c270d4a333cc211896169ac10",
+   null,
+   3
+  ],
+  "interface GPUCommandBuffer": [
+   "28f9912f6afe9bfce3b087227e08ecd2a77afa0259fb625d34922a3c28f387bb",
+   null,
+   0
+  ],
+  "GPUCommandBuffer includes GPUObjectBase": [
+   "7a2970411399b9cf34ec63216b7db405c775569a00afd80245174f4113ef0dae",
+   null,
+   0
+  ],
+  "dictionary GPUCommandBufferDescriptor": [
+   "7e493788377bffe1e98d6266969596670faafc7f08904df388bb3ddcc7c15a59",
+   "GPUObjectDescriptorBase",
+   0
+  ],
+  "interface mixin GPUCommandsMixin": [
+   "84b34ba707c6e55cfda3b25d73da5182fbcf8e3fe135d1ce9b46f1ca68f78b28",
+   null,
+   0
+  ],
+  "interface GPUCommandEncoder": [
+   "5a9ea6c56dff49e3fa152a1a19b146150269f38f39c2b2df623ad237fc5ac2cc",
+   null,
+   10
+  ],
+  "GPUCommandEncoder includes GPUObjectBase": [
+   "aeef38e9c95d722ee7eee018007d8f6a60c808857b461c164292fd546aa91c7a",
+   null,
+   0
+  ],
+  "GPUCommandEncoder includes GPUCommandsMixin": [
+   "c09670e0b64111603117d98e4587b7ee1dc3e475df9aff3351dc6672dfa52eae",
+   null,
+   0
+  ],
+  "GPUCommandEncoder includes GPUDebugCommandsMixin": [
+   "ebd90ac83989f7d650517d1c2fd5350e0df930291134de99b90d3daf2997ad5e",
+   null,
+   0
+  ],
+  "dictionary GPUCommandEncoderDescriptor": [
+   "bb2a4de09368397019fb244d9202219af88693c07089d047edefabcf562d8f5a",
+   "GPUObjectDescriptorBase",
+   0
+  ],
+  "interface mixin GPUBindingCommandsMixin": [
+   "73cd57d4638751b5ec64b6db7abead99fb72754c123773227969cd648618714f",
+   null,
+   3
+  ],
+  "interface mixin GPUDebugCommandsMixin": [
+   "e3c6449e71f2c3925172a3bdd7a0abe0fc9019a62d02104f71ea302cd6b2471e",
+   null,
+   3
+  ],
+  "interface GPUComputePassEncoder": [
+   "1af403e68defb5f8746e4fee3db9e17b79a082011fa5e04033a7bac65678231f",
+   null,
+   4
+  ],
+  "GPUComputePassEncoder includes GPUObjectBase": [
+   "9f908375adee18ef1acb8811f500f37b5d9d8861724235f6b4a20a1b89f91292",
+   null,
+   0
+  ],
+  "GPUComputePassEncoder includes GPUCommandsMixin": [
+   "a57b094737e4f0b10f966a111483118e2ef971418b969376ca5ec3ff95a64bfd",
+   null,
+   0
+  ],
+  "GPUComputePassEncoder includes GPUDebugCommandsMixin": [
+   "715bc48473f33be09f31a08484426f85c25236ba7f3e049d99f19a2cf038a1d7",
+   null,
+   0
+  ],
+  "GPUComputePassEncoder includes GPUBindingCommandsMixin": [
+   "5e4ebb7f42eac8904a367e350616c7a2bf577c737978cfa19f59287d825fc2f2",
+   null,
+   0
+  ],
+  "dictionary GPUComputePassTimestampWrites": [
+   "376735fe589269d5b6c756fbde49b6c8f5c45d7cb49875cc09ba462b3621c5fb",
+   null,
+   3
+  ],
+  "dictionary GPUComputePassDescriptor": [
+   "70180a82ad2e36adbf73d819f84ef12ed5b04621442d11cb018ebbf9f11e674a",
+   "GPUObjectDescriptorBase",
+   1
+  ],
+  "interface GPURenderPassEncoder": [
+   "4f3ee4ecc8e05e90be021ab6e27dc9fe4889bf2e34b4af20e78183a4d72ed406",
+   null,
+   8
+  ],
+  "GPURenderPassEncoder includes GPUObjectBase": [
+   "57237aba151096783c4c830a4818939250f459a47f117d1c19d0ba9baf856114",
+   null,
+   0
+  ],
+  "GPURenderPassEncoder includes GPUCommandsMixin": [
+   "fcee9bad37806b7dae73f947ec8ca6ec1bb2b3bff5ede4a4c02a9433ba618a07",
+   null,
+   0
+  ],
+  "GPURenderPassEncoder includes GPUDebugCommandsMixin": [
+   "a061d4b6ed37c1030fb150dbbaa14c8a500d4b3262de8bb5531a17c2aab219e7",
+   null,
+   0
+  ],
+  "GPURenderPassEncoder includes GPUBindingCommandsMixin": [
+   "94d289cbe4184df9f2d0a491fa7af3f240af25ad51c8381eff48d8bcebdefb61",
+   null,
+   0
+  ],
+  "GPURenderPassEncoder includes GPURenderCommandsMixin": [
+   "5ec8d6fc0733e6eb1541824093224f9f3bc280c992e2045be82bd20668e3f8d6",
+   null,
+   0
+  ],
+  "dictionary GPURenderPassTimestampWrites": [
+   "e1f96d1bfbd8097358be9f7fb3a625d4c3f805ccc612fa5ed924c7dd55b1730a",
+   null,
+   3
+  ],
+  "dictionary GPURenderPassDescriptor": [
+   "f600d6f0d4def6fae3dffda625a8a1fb4b343d2e9cefa7c69cdf46fc85e1fb4b",
+   "GPUObjectDescriptorBase",
+   5
+  ],
+  "dictionary GPURenderPassColorAttachment": [
+   "be33da85c00a24f174e7e44a859f3fe38f2e4828a8bfaa744c87c71b80957ff4",
+   null,
+   6
+  ],
+  "dictionary GPURenderPassDepthStencilAttachment": [
+   "6d0984d74b2e81dab90f8908c7fdb0b049c41a1525cf56e25fafa7a76872bfda",
+   null,
+   9
+  ],
+  "enum GPULoadOp": [
+   "d81e9b4c6cc250b818e9272084b55da8e1753afe5ff0d78da6e360a45839868a",
+   null,
+   2
+  ],
+  "enum GPUStoreOp": [
+   "5fff56dc7438dad9e583109cbeaa731d4b5f3d112b38c389dcbb6ef486494796",
+   null,
+   2
+  ],
+  "dictionary GPURenderPassLayout": [
+   "79f4af65531c63b0ba973f9a29d4dad6c2d0002d35ba08f9ffeee48efda0a458",
+   "GPUObjectDescriptorBase",
+   3
+  ],
+  "interface mixin GPURenderCommandsMixin": [
+   "0d845af5dbb57936395ba6e211a09abe64fd40ac964632184bd18671d878238f",
+   null,
+   7
+  ],
+  "interface GPURenderBundle": [
+   "111cafd6e277ada31017c1513e40b8266a64793cf89b79ebb181774232798802",
+   null,
+   0
+  ],
+  "GPURenderBundle includes GPUObjectBase": [
+   "f139a1db37a230916b7ca8c063f116f07cb0c03714a152bf964b3ea91fbd345a",
+   null,
+   0
+  ],
+  "dictionary GPURenderBundleDescriptor": [
+   "dd0de61b013997804663a1765dbdb79bef5dedcf5987dab0446ead8fd750fe85",
+   "GPUObjectDescriptorBase",
+   0
+  ],
+  "interface GPURenderBundleEncoder": [
+   "0514c61994c2d19829d8f690459428246604aafee05fd438d1f2d322582612e2",
+   null,
+   1
+  ],
+  "GPURenderBundleEncoder includes GPUObjectBase": [
+   "8fe9f385fb9afc16c009323472a31affc0f261ac0d816dcebba0e7f6001cf0b6",
+   null,
+   0
+  ],
+  "GPURenderBundleEncoder includes GPUCommandsMixin": [
+   "709c2975a30aae6b1bbf2c8842ac01e52fb55599bc120485e94bf4395d00364d",
+   null,
+   0
+  ],
+  "GPURenderBundleEncoder includes GPUDebugCommandsMixin": [
+   "ee7cf10744b3ea6d45f02501c49ac0edb8fe9232de8fe1586773a0209dd25249",
+   null,
+   0
+  ],
+  "GPURenderBundleEncoder includes GPUBindingCommandsMixin": [
+   "5d9b95bee594ee8614037fae7198950214758c077baa5c5b4757604e3875e03f",
+   null,
+   0
+  ],
+  "GPURenderBundleEncoder includes GPURenderCommandsMixin": [
+   "5d5135811c4097345bf2361a2e1c1f48d48440078f2fb8ab84f0a5a79385714b",
+   null,
+   0
+  ],
+  "dictionary GPURenderBundleEncoderDescriptor": [
+   "834ac0cf43e3a8c96513ef159b11861cab0c3e01e0c7a00fdc5fd40d30b4b547",
+   "GPURenderPassLayout",
+   2
+  ],
+  "dictionary GPUQueueDescriptor": [
+   "34ca9fe58c7eb223fbd01cf12d3893d655e0d2af624eac263e49b456e2930dd2",
+   "GPUObjectDescriptorBase",
+   0
+  ],
+  "interface GPUQueue": [
+   "c80ae9a1363a7bbbcabf7369b587b281cead8cf805decef4a3e1cdcb1f32a3b3",
+   null,
+   5
+  ],
+  "GPUQueue includes GPUObjectBase": [
+   "fd7f079fabab509179b6ba50d3ae0644bb25d9223af5f2b6baa0bef523225926",
+   null,
+   0
+  ],
+  "interface GPUQuerySet": [
+   "c4449bc407c39904214201bb7598246bc9ba85ec54de832b957bdbfc40582a1d",
+   null,
+   3
+  ],
+  "GPUQuerySet includes GPUObjectBase": [
+   "d5bdec00d4305db2885b855d1d8e915458c5105347b87e843ef1a1999de29f3b",
+   null,
+   0
+  ],
+  "dictionary GPUQuerySetDescriptor": [
+   "1c5eadfd97183e3bae76b14d897bdf84abaeb6f758255da49b6debf4630b006b",
+   "GPUObjectDescriptorBase",
+   2
+  ],
+  "enum GPUQueryType": [
+   "02908922177894a517c1f079fc134dcadf30a2490068f8f6150bde2379057920",
+   null,
+   2
+  ],
+  "interface GPUCanvasContext": [
+   "06a672d3a32d03157f6698171ea0716b88c70f91bd582ac4cddef26f588c4133",
+   null,
+   5
+  ],
+  "enum GPUCanvasAlphaMode": [
+   "e8bd7e32c41bfdf23988f2f2564f24a31bfe8ad993c02c8fe4cdc03ba5ebf5c0",
+   null,
+   2
+  ],
+  "dictionary GPUCanvasConfiguration": [
+   "1e9e2a7011cac17762a298c50921113aeed2a829318c11162d262383c4cb9ca0",
+   null,
+   7
+  ],
+  "enum GPUDeviceLostReason": [
+   "48ea4503f6ce793471e64f59602474648b776dfbe2858d440d601d4b5dd16187",
+   null,
+   2
+  ],
+  "interface GPUDeviceLostInfo": [
+   "8a1b9875468fd82e3f9c4cec0637bb22a38347e251aea65fa66eb2bb51d770bd",
+   null,
+   2
+  ],
+  "partial interface GPUDevice [lost]": [
+   "d2fa2c703cabb193557551ba1a59c5446a31d05c53fd445a1329ba510e3b0988",
+   null,
+   1
+  ],
+  "interface GPUError": [
+   "8e35f69fda0be7aeb823d6a90073d075f03abc5bfa20a17dcb51b82d1c38b05c",
+   null,
+   1
+  ],
+  "interface GPUValidationError": [
+   "798ca01eb70f305855e58eaabc063b0e015232693c7bb8afdf2455f03bab9d2f",
+   "GPUError",
+   1
+  ],
+  "interface GPUOutOfMemoryError": [
+   "1df0a01ab00af31f54245b5cf584a04902b4b9963f124d54cc75dec1bd3257ed",
+   "GPUError",
+   1
+  ],
+  "interface GPUInternalError": [
+   "3d769ec8f06e23ce84e011a12707dc4355c6c65c506cd26240228d522ce7a6e4",
+   "GPUError",
+   1
+  ],
+  "enum GPUErrorFilter": [
+   "d90295e0237eff3c325fb1b66e3c5c6152fdeea7d9826d1b3956fcbdd120a2db",
+   null,
+   3
+  ],
+  "partial interface GPUDevice [popErrorScope,pushErrorScope]": [
+   "76d7ae6e2af27a2a96df304a6417aa83d76c81199acafcc34e77bea154bf19cd",
+   null,
+   2
+  ],
+  "interface GPUUncapturedErrorEvent": [
+   "6f61abac5fdf28a11ec99b8685b96de05a7038d135da993898b11de74ac2b560",
+   "Event",
+   2
+  ],
+  "dictionary GPUUncapturedErrorEventInit": [
+   "39422286dbf7a0d71634d505cd45b2ee11bba067222d002e830b8dfbb79f65e7",
+   "EventInit",
+   1
+  ],
+  "partial interface GPUDevice [onuncapturederror]": [
+   "b3b67c12b0ea35e71573ec10a9851b08807ddc869f4eefb097ad0770b7cfbe9b",
+   null,
+   1
+  ],
+  "typedef GPUBufferDynamicOffset": [
+   "90e9a832be25fc02cfca85d5dd8d84d960aa93a30c69b1a4ca8bff76b51f3e4a",
+   null,
+   0
+  ],
+  "typedef GPUStencilValue": [
+   "457b48b3891be1d7bb75abe019a8b8d0c99a92dcce7c823c6515dea6d9ef2aed",
+   null,
+   0
+  ],
+  "typedef GPUSampleMask": [
+   "ea1d799e744aa7c20d0c252281e4f6950156bbc1ff1734901867efa55ee46e7b",
+   null,
+   0
+  ],
+  "typedef GPUDepthBias": [
+   "b276d27df221ad664ce2e88de3060af879dea1896b37d4eedbbd513dc8832206",
+   null,
+   0
+  ],
+  "typedef GPUSize64": [
+   "c5101377710214112f155992b18acee81d2711ec28109589e996781e8ebb4805",
+   null,
+   0
+  ],
+  "typedef GPUIntegerCoordinate": [
+   "ca72a4a55bca614ade6a228d9e685fc7be976b93d46977dc43957ec90f2fedd7",
+   null,
+   0
+  ],
+  "typedef GPUIndex32": [
+   "22ce186a257f83761179d0791a3d55e63dda2c06a4d1e67f3c65cd3a4a36cc8e",
+   null,
+   0
+  ],
+  "typedef GPUSize32": [
+   "9ae0dc23571fc6f13dfa825de11535331fc3719b145c99d19a08bdb4974018f6",
+   null,
+   0
+  ],
+  "typedef GPUSignedOffset32": [
+   "daad78bf52de20caf086577755a2869372eb0b808fe6170572cda164a21cdbff",
+   null,
+   0
+  ],
+  "typedef GPUSize64Out": [
+   "da19463dd25038a9da9a37bcb29bac945e34bfe69009aa05ba7a47f1fedd85e5",
+   null,
+   0
+  ],
+  "typedef GPUIntegerCoordinateOut": [
+   "dbee40afb0fb6ccb7a7920ae58ed7357100b760529d1b1392c531fc1078fc0b1",
+   null,
+   0
+  ],
+  "typedef GPUSize32Out": [
+   "34571e60f22041111595ee42ab5c3fe7f4812c56a7d3f7e0fd72a60633a70f7c",
+   null,
+   0
+  ],
+  "typedef GPUFlagsConstant": [
+   "549c58c2ecee725f3090d9f850d48283a8ac27746df1fb0c35e92910e0a09fa1",
+   null,
+   0
+  ],
+  "dictionary GPUColorDict": [
+   "21979776905d17a1fb8a4b639cfcd3b5b632af2ab09dcf24cf31f7902284745e",
+   null,
+   4
+  ],
+  "typedef GPUColor": [
+   "dc2ef7a85156f10227446393a43f14c3947180337ab7c9310aab9f2e3086d29a",
+   null,
+   0
+  ],
+  "dictionary GPUOrigin2DDict": [
+   "8cea6d267aded2194bd22b6e124373a72bb01353e680368c785a609ec14744e9",
+   null,
+   2
+  ],
+  "typedef GPUOrigin2D": [
+   "a914994224613a3ed799e331d0b2eae534761556cf2e5b355e71fa68fbd387df",
+   null,
+   0
+  ],
+  "dictionary GPUOrigin3DDict": [
+   "b928f3fcb59663a3f8924dabfbf73f6122a2161cb3286e9fee00c5069d545d04",
+   null,
+   3
+  ],
+  "typedef GPUOrigin3D": [
+   "1851704322a45ca7b7e92d1b784a75d589d4c8e32dad069c60233922ff08d89e",
+   null,
+   0
+  ],
+  "dictionary GPUExtent3DDict": [
+   "05ed24fdb91b2cf952ef5d9cb9d1cf2feed6683123ae8cf20f3a04734a4a8547",
+   null,
+   3
+  ],
+  "typedef GPUExtent3D": [
+   "5db7df1bc037a4b499066479ad26074b1672384ca4d855062e84c4a2fcb9a1db",
+   null,
+   0
+  ]
+ }
+}
