@@ -23,16 +23,22 @@ def verify(directory, candidate, suite, environment):
     if not path.is_file(): return 4,{'status':'INSUFFICIENT_EVIDENCE','error':'receipt.json absent'}
     r=json.loads(path.read_text(encoding='utf-8'))
     errors=[]
+    def nonempty(v): return isinstance(v,str) and bool(v.strip())
+    if not nonempty(environment): errors.append('expected non-empty environment')
+    if not isinstance(r,dict): return 2,{'status':'INVALID_INPUT','error':'receipt object required'}
     for key,value in [('candidate',candidate),('suiteCommit',suite),('environment',environment)]:
         if r.get(key)!=value: errors.append(key+' mismatch')
     for sha in [candidate,suite]:
         if not re.fullmatch('[0-9a-f]{40}',sha): errors.append('expected full Git commit')
-    if not r.get('runId') or not r.get('scope'): errors.append('runId/scope missing')
+    if not nonempty(r.get('runId')) or not nonempty(r.get('scope')): errors.append('runId/scope missing')
+    if not isinstance(r.get('cases'),list):return 2,{'status':'INVALID_INPUT','error':'cases must be a list'}
     observed=set(); paths=set()
     for c in r.get('cases',[]):
         ident=c.get('id'); rel=c.get('artifact','')
-        if not ident or ident in observed: errors.append('missing or duplicate case id')
+        if not nonempty(ident) or ident in observed: errors.append('missing or duplicate case id')
+        if not nonempty(ident): continue
         observed.add(ident)
+        if not nonempty(rel):errors.append('invalid artifact');continue
         p=directory / rel
         if not rel or Path(rel).is_absolute() or '..' in Path(rel).parts or not p.resolve().is_relative_to(directory.resolve()) or not p.is_file():
             errors.append('invalid artifact: '+rel);continue
