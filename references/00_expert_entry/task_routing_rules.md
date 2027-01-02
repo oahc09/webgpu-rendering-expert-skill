@@ -4,7 +4,7 @@ Always read [hard_rules.md](hard_rules.md) first.
 
 First matching intent wins; retain every matching signal below.
 
-- 诊断 (diagnose): 黑屏 / 丢帧前黑 / 错位 / 总为零 / 诊断 / 失败 / 报错 / 闪烁 / 不显示 / 崩溃 / 异常 / black screen / diagnose / validation error
+- 诊断 (diagnose): 黑屏 / 丢帧前黑 / 错位 / 总为零 / 诊断 / 失败 / 报错 / 闪烁 / 不显示 / 崩溃 / 异常 / black screen / diagnose / validation error / 串色 / wrong model color
 - 验证 (verify): 验收 / 验证 / 测试 / 核对 / 对照 / 复测 / 通过标准 / 取证 / 自测 / 核验 / verify / test
 - 复盘 (retrospect): 复盘 / 事后 / 经验 / 回顾 / 事故总结 / 教训 / 失效链 / 事故时间线 / 复发 / postmortem
 - 迁移 (migrate): 迁移 / 移植 / 适配旧 / 替换旧 / 从 webgl / 从webgl / 跨 api / 改写 / 升级旧 / port from / migrate
@@ -19,3 +19,6 @@ Signals:
 - D04: roughness / 材质错位
 - W09: roughness / wgsl
 - W05: roughness / 绑定
+
+Topic guides:
+- [W05 dynamic offset](../../references/05_bindings/dynamic_offsets.md): dynamic offset / dynamicoffset / 动态偏移

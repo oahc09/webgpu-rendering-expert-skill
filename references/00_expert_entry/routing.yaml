@@ -1,7 +1,7 @@
 {
  "rulesDoc":"references/00_expert_entry/hard_rules.md",
  "intents":[
- ["diagnose","诊断",["黑屏","丢帧前黑","错位","总为零","诊断","失败","报错","闪烁","不显示","崩溃","异常","black screen","diagnose","validation error"]],
+ ["diagnose","诊断",["黑屏","丢帧前黑","错位","总为零","诊断","失败","报错","闪烁","不显示","崩溃","异常","black screen","diagnose","validation error","串色","wrong model color"]],
  ["verify","验证",["验收","验证","测试","核对","对照","复测","通过标准","取证","自测","核验","verify","test"]],
  ["retrospect","复盘",["复盘","事后","经验","回顾","事故总结","教训","失效链","事故时间线","复发","postmortem"]],
  ["migrate","迁移",["迁移","移植","适配旧","替换旧","从 webgl","从webgl","跨 api","改写","升级旧","port from","migrate"]],
@@ -10,5 +10,6 @@
  ["implement","实现",["实现","编写","画一个","搭建","创建","接入","示例","写一个","添加","做一个","implement"]],
  ["explain","概念",["是什么","解释","为什么","区别","含义","原理","何时","何为","关系","理解","explain","what is"]]
  ],
- "signals":[["D01",["黑屏","black screen"]],["W15",["帧率","性能","瓶颈","耗时"]],["D04",["roughness","材质错位"]],["W09",["roughness","wgsl"]],["W05",["roughness","绑定"]]]
+ "signals":[["D01",["黑屏","black screen"]],["W15",["帧率","性能","瓶颈","耗时"]],["D04",["roughness","材质错位"]],["W09",["roughness","wgsl"]],["W05",["roughness","绑定"]]],
+ "topics":[{"signal":"W05","words":["dynamic offset","dynamicoffset","动态偏移"],"guide":"references/05_bindings/dynamic_offsets.md"}]
 }
