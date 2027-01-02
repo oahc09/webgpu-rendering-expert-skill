@@ -9,3 +9,4 @@ description: "Diagnose browser WebGPU rendering, explain WGSL and command timeli
 3. Use the [response contracts](references/00_expert_entry/response_formats.md). Distinguish implemented material from suggested follow-up modules.
 4. For blank output start with [the triangle and timeline](references/01_fundamentals/timeline.md); do not diagnose the entire application from one sample.
 5. Link observations to a source and report what was *not* measured. [Evidence rules](references/00_expert_entry/evidence_policy.md).
+6. When batched objects silently sample each other’s data, use the [dynamic-offset diagnosis and paired draw](references/05_bindings/dynamic_offsets.md). An empty validation scope alone does not prove correct pixels.

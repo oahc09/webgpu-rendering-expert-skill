@@ -9,14 +9,20 @@ def markdown():
     out = ['# Offline routing index', '', 'Always read [' + RULES['rulesDoc'].split('/')[-1] + '](hard_rules.md) first.', '', 'First matching intent wins; retain every matching signal below.', '']
     out += ['- ' + title + ' (' + key + '): ' + ' / '.join(words) for key,title,words in RULES['intents']]
     out += ['','Signals:'] + ['- '+code+': '+' / '.join(words) for code,words in RULES['signals']]
+    out += ['', 'Topic guides:'] + ['- ['+t['signal']+' '+t['words'][0]+'](../../'+t['guide']+'): '+' / '.join(t['words']) for t in RULES['topics']]
     return '\n'.join(out)+'\n'
 
 def route(query):
     q=query.casefold()
     matched=[(key,title) for key,title,words in RULES['intents'] if any(w in q for w in words)]
     signals=[code for code,words in RULES['signals'] if any(w in q for w in words)]
+    topics=[t for t in RULES['topics'] if any(w in q for w in t['words'])]
+    for topic in topics:
+        if topic['signal'] not in signals: signals.append(topic['signal'])
+    if topics and not matched: matched=[('explain','概念')]
+    extra={'guides':[t['guide'] for t in topics]} if topics else {}
     if not matched: return 3, {'status':'NO_MATCH','readFirst':RULES['rulesDoc'],'signals':signals}
-    return 0, {'status':'ROUTE_OK','intent':matched[0][0],'also':[k for k,_ in matched[1:]],'signals':signals,'readFirst':RULES['rulesDoc']}
+    return 0, {'status':'ROUTE_OK','intent':matched[0][0],'also':[k for k,_ in matched[1:]],'signals':signals,'readFirst':RULES['rulesDoc'],**extra}
 
 def verify(directory, candidate, suite, environment):
     path=directory / 'receipt.json'
